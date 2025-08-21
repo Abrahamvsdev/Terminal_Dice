@@ -1,4 +1,4 @@
-Random rng = new Random();
+Random rng = Random.Shared;
 
 Console.WriteLine("Do you want to play? (Y/N)");
 if (WantsToPlay())
